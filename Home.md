@@ -4,7 +4,8 @@
 ```python
 from . import D     # 导入A.B.D
 from .. import E    # 导入A.E
-from ..F import G    # 导入A.F.G，.. 和 F是连着的，中间没有空格```
+from ..F import G    # 导入A.F.G，.. 和 F是连着的，中间没有空格
+```
 
 **.代表当前目录，..代表上一层目录，...代表上上层目录。**
 
@@ -19,7 +20,8 @@ package/
  subpackage2/
    __init__.py
    moduleZ.py
- moduleA.py```
+ moduleA.py
+```
 
 
 在subpackage1/moduleX.py 或者 subpackage1/__init__.py中可以这样导入module：
@@ -34,3 +36,6 @@ from ...package import bar
 from ...sys import path
 ```
  
+
+
+
