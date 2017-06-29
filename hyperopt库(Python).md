@@ -117,5 +117,5 @@ if __name__ == '__main__':
 #### MongoDB的apt-get install方法
 https://docs.mongodb.com/master/tutorial/install-mongodb-on-ubuntu/?_ga=2.28486140.1141213127.1498704951-1713412575.1498704951
 #### Github
-https://github.com/hyperopt/hyperopt
+https://github.com/hyperopt/hyperopt;
 https://github.com/Hyperopt/hyperopt-sklearn
